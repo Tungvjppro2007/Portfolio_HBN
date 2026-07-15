@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="avatar-container">
+                    <div class="avatar-placeholder">HBN</div>
+                </div>
+                <h2 class="sidebar-name">Hoàng Bảo Ngọc</h2>
+                <p class="sidebar-id">MSV: 25051424</p>
+                <p class="sidebar-uni">VNU - UEB</p>
+            </div>
+            
+            <nav class="sidebar-menu">
+                <a href="#trang-chu" class="menu-item active" data-target="trang-chu">
+                    <i class="fa-solid fa-house"></i> <span>Trang chủ</span>
+                </a>
+                <a href="#bai-1" class="menu-item" data-target="bai-1">
+                    <i class="fa-solid fa-folder-open"></i> <span>Bài 1: Quản lý Tệp tin</span>
+                </a>
+                <a href="#bai-2" class="menu-item" data-target="bai-2">
+                    <i class="fa-solid fa-magnifying-glass"></i> <span>Bài 2: Tìm kiếm Học thuật</span>
+                </a>
+                <a href="#bai-3" class="menu-item" data-target="bai-3">
+                    <i class="fa-solid fa-brain"></i> <span>Bài 3: Viết Prompt AI</span>
+                </a>
+                <a href="#bai-4" class="menu-item" data-target="bai-4">
+                    <i class="fa-solid fa-users-gear"></i> <span>Bài 4: Hợp tác Trực tuyến</span>
+                </a>
+                <a href="#bai-5" class="menu-item" data-target="bai-5">
+                    <i class="fa-solid fa-palette"></i> <span>Bài 5: AI Sáng tạo Nội dung</span>
+                </a>
+                <a href="#bai-6" class="menu-item" data-target="bai-6">
+                    <i class="fa-solid fa-shield-halved"></i> <span>Bài 6: AI có Trách nhiệm</span>
+                </a>
+                <a href="#tong-ket" class="menu-item" data-target="tong-ket">
+                    <i class="fa-solid fa-graduation-cap"></i> <span>Tổng kết & Liên hệ</span>
+                </a>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <p>&copy; 2026 Hoàng Bảo Ngọc</p>
+            </div>
+        </aside>
+
+        <!-- Toggle Button for Mobile Navigation -->
+        <button class="mobile-toggle" id="mobile-toggle-btn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <!-- Main Content Viewport -->
+        <main class="main-content">
+            
+            <!-- SECTION 1: TRANG CHỦ -->
+            <section class="portfolio-page active" id="trang-chu">
+                <div class="hero-banner">
+                    <div class="hero-text">
+                        <span class="badge">Digital Portfolio</span>
+                        <h1 class="page-title">Chào mừng đến với Portfolio của tôi</h1>
+                        <p class="hero-desc">Không gian lưu trữ kết quả học tập, kỹ năng số và những trải nghiệm thực hành công nghệ trong học thuật.</p>
+                    </div>
+                    <div class="hero-decor">
+                        <div class="decor-circle"></div>
+                    </div>
+                </div>
+
+                <div class="grid-2col">
+                    <!-- Bio Card -->
+                    <div class="card bio-card">
+                        <div class="card-header">
+                            <i class="fa-solid fa-user-graduate"></i>
+                            <h3>Thông tin sinh viên</h3>
+                        </div>
+                        <div class="card-body">
+                            <div class="info-list">
+                                <div class="info-item">
+                                    <span class="label">Họ và tên:</span>
+                                    <span class="value">Hoàng Bảo Ngọc</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="label">Mã sinh viên:</span>
+                                    <span class="value">25051424</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="label">Trường:</span>
+                                    <span class="value">Trường Đại học Kinh tế - Đại học Quốc gia Hà Nội (VNU - UEB)</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="label">Chuyên ngành:</span>
+                                    <span class="value">Quản trị Kinh doanh</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Study Goals Card -->
+                    <div class="card goals-card">
+                        <div class="card-header">
+                            <i class="fa-solid fa-bullseye"></i>
+                            <h3>Mục tiêu học tập</h3>
+                        </div>
+                        <div class="card-body">
+                            <ul class="styled-list">
+                                <li>
+                                    <span class="list-num">1</span>
+                                    <p>Nắm vững những kỹ năng số đã học, biết cách tổ chức công việc và quản lý tài liệu khoa học hơn.</p>
+                                </li>
+                                <li>
+                                    <span class="list-num">2</span>
+                                    <p>Rèn khả năng tìm kiếm và đánh giá thông tin một cách chính xác, tránh bị nhiễu bởi những nguồn không đáng tin.</p>
+                                </li>
+                                <li>
+                                    <span class="list-num">3</span>
+                                    <p>Sử dụng AI hiệu quả để tiết kiệm thời gian, học tập thông minh hơn và làm bài tốt hơn mà vẫn đảm bảo đúng tinh thần học thuật.</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Purpose Card -->
+                <div class="card purpose-card mt-4">
+                    <div class="card-header">
+                        <i class="fa-solid fa-compass"></i>
+                        <h3>Mục tiêu của Portfolio (Purpose of the Portfolio)</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="purpose-grid">
+                            <div class="purpose-item">
+                                <div class="purpose-icon"><i class="fa-solid fa-book-open"></i></div>
+                                <h4>Ghi lại sản phẩm học tập</h4>
+                                <p>Lưu giữ đầy đủ hình ảnh, bài viết, prompt, kế hoạch nhóm và video theo từng bài để thấy rõ sự thay đổi và cải thiện của bản thân qua mỗi bài tập.</p>
+                            </div>
+                            <div class="purpose-item">
+                                <div class="purpose-icon"><i class="fa-solid fa-arrows-spin"></i></div>
+                                <h4>Tự đánh giá & Rút kinh nghiệm</h4>
+                                <p>Hình thành thói quen tự phản hồi sau mỗi bài thực hành để đúc rút bài học thực tiễn và làm tốt hơn ở những lần sau.</p>
+                            </div>
+                            <div class="purpose-item">
+                                <div class="purpose-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                                <h4>Áp dụng thực tế hiệu quả</h4>
+                                <p>Biết cách đưa kiến thức vào thực tế đời sống, biến kỹ năng số thành công cụ hữu ích lâu dài và học cách sử dụng AI có trách nhiệm.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 2: BÀI 1 -->
+            <section class="portfolio-page" id="bai-1">
+                <div class="page-header">
+                    <span class="chapter-tag">Chương 1: Máy tính và thiết bị ngoại vi</span>
+                    <h2 class="section-title">Bài 1: Thao tác cơ bản với tệp tin và thư mục</h2>
+                    <p class="section-desc">Rèn luyện kỹ năng tạo, đổi tên, sao chép, di chuyển và xóa tệp tin/thư mục một cách thành thạo.</p>
+                </div>
+
+                <div class="grid-sidebar-layout">
+                    <!-- Sidebar list of steps -->
+                    <div class="steps-flow-container">
+                        <div class="card">
+                            <div class="card-header">
+                                <i class="fa-solid fa-list-check"></i>
+                                <h3>Các bước thực hiện</h3>
+                            </div>
+                            <div class="card-body">
+                                <div class="steps-list">
+                                    <div class="step-list-item active" data-step="1">
+                                        <span class="step-badge">1</span>
+                                        <span>Mở File Explorer</span>
+                                    </div>
+                                    <div class="step-list-item" data-step="2">
+                                        <span class="step-badge">2</span>
+                                        <span>Truy cập ổ đĩa/thư mục</span>
+                                    </div>
+                                    <div class="step-list-item" data-step="3">
+                                        <span class="step-badge">3</span>
+                                        <span>Tạo thư mục mới</span>
+                                    </div>
+                                    <div class="step-list-item" data-step="4">
+                                        <span class="step-badge">4</span>
+                                        <span>Vào thư mục vừa tạo</span>
+                                    </div>
+                                    <div class="step-list-item" data-step="5">
+                                        <span class="step-badge">5</span>
+                                        <span>Tạo tệp tin văn bản</span>
+                                    </div>
+                                    <div class="step-list-item" data-step="6">
+                                        <span class="step-badge">6</span>
+                                        <span>Đổi tên tệp tin</span>
+                                    </div>
+                                    <div class="step-list-item" data-step="7">
+                                        <span class="step-badge">7</span>
+                                        <span>Tạo thư mục con</span>
+                                    </div>
+                                    <div class="step-list-item" data-step="8">
+                                        <span class="step-badge">8</span>
+                                        <span>Sao chép tệp tin</span>
+                                    </div>
+                                    <div class="step-list-item" data-step="9">
+                                        <span class="step-badge">9</span>
+                                        <span>Di chuyển tệp tin</span>
+                                    </div>
+                                    <div class="step-list-item" data-step="10">
+                                        <span class="step-badge">10</span>
+                                        <span>Xóa tệp tin</span>
+                                    </div>
+                                    <div class="step-list-item" data-step="11">
+                                        <span class="step-badge">11</span>
+                                        <span>Xóa vĩnh viễn</span>
+                                    </div>
+                                    <div class="step-list-item" data-step="12">
+                                        <span class="step-badge">12</span>
+                                        <span>Khôi phục từ Thùng rác</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step Content details -->
+                    <div class="step-details-container">
+                        <div class="card step-content-card">
+                            <div class="card-body">
+                                <!-- Step 1 Content -->
+                                <div class="step-detail-view active" id="step-detail-1">
+                                    <h4 class="step-title"><span class="highlight">Bước 1:</span> Mở File Explorer</h4>
+                                    <p class="step-desc">Nhấn tổ hợp phím <strong>Windows + E</strong> hoặc nhấp vào biểu tượng thư mục màu vàng trên thanh tác vụ (Taskbar) để khởi động File Explorer.</p>
+                                </div>
+                                <!-- Step 2 Content -->
+                                <div class="step-detail-view" id="step-detail-2">
+                                    <h4 class="step-title"><span class="highlight">Bước 2:</span> Truy cập ổ đĩa hoặc thư mục làm việc</h4>
+                                    <p class="step-desc">Ở cột bên trái của File Explorer, nhấp vào <strong>This PC</strong>, sau đó nhấp đúp vào một ổ đĩa không phải ổ hệ thống (ví dụ: ổ <strong>D:</strong> hoặc <strong>E:</strong>). Nếu máy tính của bạn chỉ có ổ đĩa hệ thống <strong>C:</strong>, hãy truy cập vào thư mục mặc định <strong>Documents</strong>.</p>
+                                </div>
+                                <!-- Step 3 Content -->
+                                <div class="step-detail-view" id="step-detail-3">
+                                    <h4 class="step-title"><span class="highlight">Bước 3:</span> Tạo thư mục mới</h4>
+                                    <p class="step-desc">Nhấp chuột phải vào một khoảng trống bất kỳ trong thư mục hiện tại -> Chọn <strong>New</strong> -> Chọn <strong>Folder</strong>.<br>Đặt tên thư mục theo cấu trúc: <code>ThucHanh_hoten_sinhvien</code> (ví dụ: <code>ThucHanh_HoangBaoNgoc</code>). Nhấn <strong>Enter</strong> để xác nhận.</p>
+                                </div>
+                                <!-- Step 4 Content -->
+                                <div class="step-detail-view" id="step-detail-4">
+                                    <h4 class="step-title"><span class="highlight">Bước 4:</span> Vào thư mục vừa tạo</h4>
+                                    <p class="step-desc">Nhấp đúp chuột vào thư mục <code>ThucHanh_HoangBaoNgoc</code> để bắt đầu thao tác bên trong.</p>
+                                </div>
+                                <!-- Step 5 Content -->
+                                <div class="step-detail-view" id="step-detail-5">
+                                    <h4 class="step-title"><span class="highlight">Bước 5:</span> Tạo tệp tin văn bản (Text Document)</h4>
+                                    <p class="step-desc">Nhấp chuột phải vào khoảng trống -> Chọn <strong>New</strong> -> Chọn <strong>Text Document</strong>.<br>Đặt tên tệp là <code>GhiChu.txt</code>. Nhấn <strong>Enter</strong>.</p>
+                                </div>
+                                <!-- Step 6 Content -->
+                                <div class="step-detail-view" id="step-detail-6">
+                                    <h4 class="step-title"><span class="highlight">Bước 6:</span> Đổi tên tệp tin</h4>
+                                    <p class="step-desc">Nhấp chuột phải vào tệp <code>GhiChu.txt</code> -> Chọn <strong>Rename</strong> (hoặc nhấn phím tắt <strong>F2</strong>).<br>Đổi tên tệp thành <code>GhiChuQuanTrong.txt</code>. Nhấn <strong>Enter</strong>.</p>
+                                </div>
+                                <!-- Step 7 Content -->
+                                <div class="step-detail-view" id="step-detail-7">
+                                    <h4 class="step-title"><span class="highlight">Bước 7:</span> Tạo thư mục con</h4>
+                                    <p class="step-desc">Trong thư mục <code>ThucHanh_HoangBaoNgoc</code>, nhấp chuột phải -> Chọn <strong>New</strong> -> Chọn <strong>Folder</strong>. Đặt tên thư mục con là <code>TaiLieu</code>.</p>
+                                </div>
+                                <!-- Step 8 Content -->
+                                <div class="step-detail-view" id="step-detail-8">
+                                    <h4 class="step-title"><span class="highlight">Bước 8:</span> Sao chép tệp tin (Copy & Paste)</h4>
+                                    <p class="step-desc">Nhấp chuột phải vào tệp <code>GhiChuQuanTrong.txt</code> -> Chọn <strong>Copy</strong> (hoặc nhấn tổ hợp <strong>Ctrl + C</strong>).<br>Nhấp đúp vào thư mục <code>TaiLieu</code> để mở ra, nhấp chuột phải vào khoảng trống -> Chọn <strong>Paste</strong> (hoặc nhấn <strong>Ctrl + V</strong>). Lúc này bạn sẽ có một bản sao của tệp tin nằm trong thư mục con <code>TaiLieu</code>.</p>
+                                </div>
+                                <!-- Step 9 Content -->
+                                <div class="step-detail-view" id="step-detail-9">
+                                    <h4 class="step-title"><span class="highlight">Bước 9:</span> Di chuyển tệp tin (Cut & Paste)</h4>
+                                    <p class="step-desc">Quay lại thư mục cha <code>ThucHanh_HoangBaoNgoc</code>. Tạo một tệp mới tên là <code>DiChuyen.txt</code> bằng cách nhấp chuột phải -> <strong>New</strong> -> <strong>Text Document</strong>.<br>Nhấp chuột phải vào tệp <code>DiChuyen.txt</code> -> Chọn <strong>Cut</strong> (hoặc nhấn <strong>Ctrl + X</strong>).<br>Nhấp đúp vào thư mục con <code>TaiLieu</code>, nhấp chuột phải -> Chọn <strong>Paste</strong> (hoặc nhấn <strong>Ctrl + V</strong>). Tệp tin gốc sẽ biến mất khỏi vị trí cũ và xuất hiện tại thư mục mới.</p>
+                                </div>
+                                <!-- Step 10 Content -->
+                                <div class="step-detail-view" id="step-detail-10">
+                                    <h4 class="step-title"><span class="highlight">Bước 10:</span> Xóa tệp tin</h4>
+                                    <p class="step-desc">Mở thư mục <code>TaiLieu</code>, nhấp chuột phải vào tệp <code>GhiChuQuanTrong.txt</code> -> Chọn <strong>Delete</strong>. Tệp tin này sẽ được di chuyển vào <strong>Thùng rác (Recycle Bin)</strong> của máy tính.</p>
+                                </div>
+                                <!-- Step 11 Content -->
+                                <div class="step-detail-view" id="step-detail-11">
+                                    <h4 class="step-title"><span class="highlight">Bước 11:</span> Xóa vĩnh viễn tệp tin</h4>
+                                    <p class="step-desc">Chọn tệp <code>DiChuyen.txt</code> trong thư mục <code>TaiLieu</code>, nhấn giữ phím <strong>Shift</strong> và nhấn phím <strong>Delete</strong>.<br>Một cảnh báo sẽ xuất hiện hỏi bạn có chắc chắn muốn xóa vĩnh viễn. Nhấp <strong>Yes</strong> để đồng ý. Tệp sẽ bị xóa trực tiếp mà không đi qua Thùng rác.</p>
+                                </div>
+                                <!-- Step 12 Content -->
+                                <div class="step-detail-view" id="step-detail-12">
+                                    <h4 class="step-title"><span class="highlight">Bước 12:</span> Khôi phục tệp tin từ Thùng rác (Tùy chọn)</h4>
+                                    <p class="step-desc">Tìm biểu tượng <strong>Recycle Bin</strong> trên màn hình Desktop của bạn, nhấp đúp chuột để mở.<br>Tìm tệp tin <code>GhiChuQuanTrong.txt</code> đã bị xóa ở Bước 10, nhấp chuột phải vào tệp đó và chọn <strong>Restore</strong>. Tệp tin sẽ ngay lập tức được trả về vị trí ban đầu trong thư mục <code>TaiLieu</code>.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Folder Structure Result -->
+                <div class="card mt-4">
+                    <div class="card-header">
+                        <i class="fa-solid fa-network-wired"></i>
+                        <h3>Kết quả tổ chức thư mục khoa học</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="grid-2col">
+                            <div class="tree-container">
+                                <h4 class="info-title">Cấu trúc thư mục (Folder Tree)</h4>
+                                <div class="folder-tree">
+                                    <ul>
+                                        <li>
+                                            <i class="fa-solid fa-hard-drive font-purple"></i> Documents (D:)
+                                            <ul>
+                                                <li><i class="fa-regular fa-folder"></i> Altstore</li>
+                                                <li>
+                                                    <i class="fa-regular fa-folder-open font-purple"></i> Data
+                                                    <ul>
+                                                        <li><i class="fa-regular fa-folder"></i> Cá nhân</li>
+                                                        <li>
+                                                            <i class="fa-regular fa-folder-open font-purple"></i> Học tập
+                                                            <ul>
+                                                                <li><i class="fa-regular fa-folder"></i> Chung</li>
+                                                                <li><i class="fa-regular fa-folder"></i> CV</li>
+                                                                <li><i class="fa-regular fa-folder"></i> Kì 1</li>
+                                                                <li><i class="fa-regular fa-folder"></i> kì 2</li>
+                                                            </ul>
+                                                        </li>
+                                                    </ul>
+                                                </li>
+                                            </ul>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="tree-explanation">
+                                <h4 class="info-title">Phân tích giải pháp</h4>
+                                <p>Tôi thiết kế cấu trúc thư mục theo hướng phân loại rõ ràng theo mục đích sử dụng để dễ quản lý và tránh bị lẫn tài liệu.</p>
+                                <p>Trong đó, thư mục <strong>Data</strong> được dùng làm nơi lưu trữ chính, sau đó chia nhỏ thành các nhóm như <strong>Cá nhân</strong>, <strong>Học tập</strong>, <strong>Chung</strong> và <strong>CV</strong> nhằm tách biệt tài liệu theo từng lĩnh vực cụ thể. Việc phân chia thêm theo <strong>Kỳ 1</strong> và <strong>Kỳ 2</strong> giúp tôi sắp xếp bài tập, tài liệu môn học theo từng giai đoạn học tập, thuận tiện cho việc tìm lại khi ôn thi hoặc tổng hợp. Cách tổ chức này giúp tiết kiệm thời gian, hạn chế thất lạc file và tạo thói quen làm việc khoa học hơn.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proof Section -->
+                <div class="proof-section mt-4">
+                    <h3 class="proof-title"><i class="fa-solid fa-file-signature"></i> Minh chứng làm bài</h3>
+                    <div class="carousel-container">
+                        <div class="carousel-slide">
+                            <div class="image-box">
+                                <img src="images/image2.png" alt="Minh họa bước thực hiện">
+                                <span class="image-caption">Hình ảnh minh họa các bước thực hiện trên Windows</span>
+                            </div>
+                            <div class="image-box">
+                                <img src="images/image5.png" alt="Kết quả cấu trúc">
+                                <span class="image-caption">Hình ảnh kết quả cấu trúc thư mục sau khi làm</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doc-link-container">
+                        <a href="https://docs.google.com/document/d/1Zff1LK-DuTtzKQuXggSDlN5gXec_yRAp/edit" target="_blank" class="btn btn-primary">
+                            <i class="fa-solid fa-file-word"></i> Xem tài liệu hướng dẫn chi tiết
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 3: BÀI 2 -->
+            <section class="portfolio-page" id="bai-2">
+                <div class="page-header">
+                    <span class="chapter-tag">Chương 2: Khai thác dữ liệu và thông tin</span>
+                    <h2 class="section-title">Bài 2: Tìm kiếm và đánh giá thông tin học thuật</h2>
+                    <p class="section-desc">Phát triển kỹ năng tìm kiếm và đánh giá tính tin cậy của thông tin học thuật từ các nguồn đáng tin cậy.</p>
+                </div>
+
+                <!-- Topic Card -->
+                <div class="card mb-4 bg-light-purple">
+                    <div class="card-body">
+                        <div class="topic-info">
+                            <i class="fa-solid fa-bookmark topic-icon"></i>
+                            <div>
+                                <h4 class="topic-title">Chủ đề nghiên cứu lựa chọn:</h4>
+                                <p class="topic-desc"><strong>“Án lệ Việt Nam – vai trò và thực tiễn áp dụng trong hệ thống pháp luật”</strong></p>
+                                <p class="topic-reason"><em>Lý do lựa chọn:</em> Án lệ đã chính thức được thừa nhận tại Việt Nam từ năm 2016 và đang đóng vai trò ngày càng rõ nét, ảnh hưởng trực tiếp tới hoạt động xét xử và cải cách tư pháp hiện nay.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Process Steps -->
+                <div class="card mb-4">
+                    <div class="card-header">
+                        <i class="fa-solid fa-gears"></i>
+                        <h3>Quy trình thực hiện & Thu thập dữ liệu</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="process-timeline">
+                            <div class="timeline-step">
+                                <div class="timeline-badge">1</div>
+                                <div class="timeline-content">
+                                    <h5>Xác định nguồn tìm kiếm bắt buộc</h5>
+                                    <p>Tập trung khai thác thông tin từ 4 nhóm nguồn cốt lõi: Cơ sở dữ liệu học thuật (Google Scholar), Tạp chí chuyên ngành, Sách chuyên khảo và Nguồn mở trên Internet. Ngoài ra, bổ sung thêm Cổng thông tin điện tử của Tòa án nhân dân tối cao (TANDTC) và báo cáo chính sách để đảm bảo tính thực tiễn.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-step">
+                                <div class="timeline-badge">2</div>
+                                <div class="timeline-content">
+                                    <h5>Thu thập 10 tài liệu tham khảo chất lượng</h5>
+                                    <p>Tiến hành thu thập 10 nguồn tài liệu về án lệ Việt Nam trong giai đoạn 2015–2025 (bao gồm ít nhất 5 bài báo khoa học phản biện). Nổi bật là các công trình nghiên cứu sâu của các học giả lớn như Nguyễn Văn Cường (2018), Trần Thị Hiền (2020), và Lê Mai Anh (2021).</p>
+                                </div>
+                            </div>
+                            <div class="timeline-step">
+                                <div class="timeline-badge">3</div>
+                                <div class="timeline-content">
+                                    <h5>Tiêu chí đánh giá độ tin cậy</h5>
+                                    <p>Đánh giá nghiêm ngặt từng nguồn dựa trên các tiêu chí khoa học: <strong>Uy tín tác giả</strong>, <strong>Cơ quan xuất bản</strong>, <strong>Phương pháp nghiên cứu</strong>, <strong>Chỉ số trích dẫn (Citations)</strong>, và <strong>Tính cập nhật</strong>. Ưu tiên cao các bài viết trên tạp chí có bình duyệt.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Academic sources table -->
+                <div class="card mb-4">
+                    <div class="card-header">
+                        <i class="fa-solid fa-table"></i>
+                        <h3>Bảng tổng hợp & Đánh giá nguồn tài liệu</h3>
+                    </div>
+                    <div class="card-body overflow-x">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>STT</th>
+                                    <th>Tác giả / Cơ quan</th>
+                                    <th>Năm</th>
+                                    <th>Loại nguồn</th>
+                                    <th>Tiêu chí nổi bật & Đánh giá</th>
+                                    <th class="text-center">Độ tin cậy</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>1</td>
+                                    <td><strong>Nguyễn Văn Cường</strong></td>
+                                    <td>2018</td>
+                                    <td>Bài báo khoa học</td>
+                                    <td>Đăng trên tạp chí nghiên cứu lập pháp, phân tích thực trạng áp dụng án lệ tại tòa án cấp tỉnh, chỉ số trích dẫn cao.</td>
+                                    <td class="text-center font-purple"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> (5/5)</td>
+                                </tr>
+                                <tr>
+                                    <td>2</td>
+                                    <td><strong>Trần Thị Hiền</strong></td>
+                                    <td>2020</td>
+                                    <td>Bài báo khoa học</td>
+                                    <td>Phân tích sâu vai trò của án lệ trong việc lấp đầy khoảng trống pháp luật, luận điểm sắc bén và cấu trúc khoa học.</td>
+                                    <td class="text-center font-purple"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> (5/5)</td>
+                                </tr>
+                                <tr>
+                                    <td>3</td>
+                                    <td><strong>Lê Mai Anh</strong></td>
+                                    <td>2021</td>
+                                    <td>Sách chuyên khảo</td>
+                                    <td>Nhà xuất bản Chính trị Quốc gia Sự thật, nghiên cứu toàn diện hệ thống án lệ Việt Nam trong tiến trình hội nhập.</td>
+                                    <td class="text-center font-purple"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> (5/5)</td>
+                                </tr>
+                                <tr>
+                                    <td>4</td>
+                                    <td><strong>Tòa án nhân dân tối cao</strong></td>
+                                    <td>2023</td>
+                                    <td>Báo cáo chính thức</td>
+                                    <td>Số liệu thực tế chính thức về việc áp dụng án lệ tại các cấp tòa án Việt Nam trong 5 năm gần nhất. Nguồn chính thống nhất.</td>
+                                    <td class="text-center font-purple"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> (5/5)</td>
+                                </tr>
+                                <tr>
+                                    <td>5</td>
+                                    <td><strong>Phạm Hồng Hải</strong></td>
+                                    <td>2019</td>
+                                    <td>Tạp chí chuyên ngành</td>
+                                    <td>Nghiên cứu giá trị pháp lý của án lệ đối với hoạt động xét xử dân sự. Bài phân tích chi tiết, có ví dụ án lệ cụ thể.</td>
+                                    <td class="text-center font-purple"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i> (4/5)</td>
+                                </tr>
+                                <tr>
+                                    <td>6</td>
+                                    <td><strong>Đỗ Văn Đại</strong></td>
+                                    <td>2022</td>
+                                    <td>Sách chuyên khảo</td>
+                                    <td>Chuyên gia luật dân sự hàng đầu, phân tích cụ thể các bản án và án lệ hợp đồng, tính ứng dụng thực tiễn rất cao.</td>
+                                    <td class="text-center font-purple"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> (5/5)</td>
+                                </tr>
+                                <tr>
+                                    <td>7</td>
+                                    <td><strong>Nguyễn Minh Hằng</strong></td>
+                                    <td>2020</td>
+                                    <td>Tạp chí chuyên ngành</td>
+                                    <td>Khảo sát kỹ năng viện dẫn án lệ của luật sư trong tranh tụng thực tế. Hướng nghiên cứu mang tính ứng dụng thực chiến tốt.</td>
+                                    <td class="text-center font-purple"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i> (4/5)</td>
+                                </tr>
+                                <tr>
+                                    <td>8</td>
+                                    <td><strong>Bộ Tư pháp</strong></td>
+                                    <td>2024</td>
+                                    <td>Báo cáo chính sách</td>
+                                    <td>Đề án hoàn thiện thể chế về án lệ và giải thích pháp luật tại Việt Nam, mang tính định hướng lập pháp.</td>
+                                    <td class="text-center font-purple"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> (5/5)</td>
+                                </tr>
+                                <tr>
+                                    <td>9</td>
+                                    <td><strong>Vũ Thị Hồng Yến</strong></td>
+                                    <td>2021</td>
+                                    <td>Bài báo khoa học</td>
+                                    <td>Nghiên cứu các án lệ về quyền sở hữu tài sản. Cơ sở lý luận tốt nhưng phạm vi nghiên cứu hẹp ở mảng tài sản.</td>
+                                    <td class="text-center font-purple"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i> (4/5)</td>
+                                </tr>
+                                <tr>
+                                    <td>10</td>
+                                    <td><strong>Cổng thông tin TANDTC</strong></td>
+                                    <td>2025</td>
+                                    <td>Nguồn mở chính thống</td>
+                                    <td>Danh sách cập nhật đầy đủ và chính xác tất cả các án lệ đã được ban hành. Có đầy đủ văn bản gốc để tải về.</td>
+                                    <td class="text-center font-purple"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> (5/5)</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Proof Section -->
+                <div class="proof-section mt-4">
+                    <h3 class="proof-title"><i class="fa-solid fa-file-signature"></i> Minh chứng làm bài</h3>
+                    <div class="image-showcase">
+                        <div class="image-box single-img-box">
+                            <img src="images/image8.png" alt="Tìm kiếm Google Scholar">
+                            <span class="image-caption">Hình ảnh minh chứng thực hành tìm kiếm tài liệu trên Google với từ khóa "án lệ việt nam"</span>
+                        </div>
+                    </div>
+                    <div class="doc-link-container">
+                        <a href="https://docs.google.com/document/d/1tiTXwOH4KzpAvRCQtRVxYMuwYe-ZW-9g/edit" target="_blank" class="btn btn-primary">
+                            <i class="fa-solid fa-file-word"></i> Xem tài liệu tổng hợp án lệ chi tiết
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 4: BÀI 3 -->
+            <section class="portfolio-page" id="bai-3">
+                <div class="page-header">
+                    <span class="chapter-tag">Chương 3: Tổng quan về trí tuệ nhân tạo</span>
+                    <h2 class="section-title">Bài 3: Viết prompt hiệu quả cho các tác vụ học tập</h2>
+                    <p class="section-desc">Học cách làm việc tối ưu với AI thông qua việc xây dựng, so sánh và đánh giá các kỹ thuật viết prompt khác nhau.</p>
+                </div>
+
+                <!-- Prompt tasks comparison -->
+                <div class="card mb-4">
+                    <div class="card-header">
+                        <i class="fa-solid fa-table-list"></i>
+                        <h3>So sánh 3 cấp độ Prompt cho 3 Tác vụ học tập chính</h3>
+                    </div>
+                    <div class="card-body overflow-x">
+                        <table class="prompt-table">
+                            <thead>
+                                <tr>
+                                    <th style="width: 12%;">Mức độ</th>
+                                    <th style="width: 15%;">Đặc điểm</th>
+                                    <th>Tác vụ 1: Tóm tắt ngữ pháp</th>
+                                    <th>Tác vụ 2: Giải thích khái niệm</th>
+                                    <th>Tác vụ 3: Tạo bộ câu hỏi ôn tập</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="prompt-row-basic">
+                                    <td><strong>Cơ bản</strong></td>
+                                    <td>Ngắn gọn, chưa có hướng dẫn chi tiết hay giới hạn cụ thể.</td>
+                                    <td class="prompt-cell">“Tóm tắt nội dung về thì hiện tại hoàn thành.”</td>
+                                    <td class="prompt-cell">“Máy tính lượng tử là gì?”</td>
+                                    <td class="prompt-cell">“Tạo một số câu hỏi ôn tập về lịch sử Trí tuệ nhân tạo.”</td>
+                                </tr>
+                                <tr class="prompt-row-mid">
+                                    <td><strong>Cải tiến</strong></td>
+                                    <td>Bổ sung yêu cầu chi tiết về hình thức, nội dung và độ dài.</td>
+                                    <td class="prompt-cell">“Hãy tóm tắt bài học về thì hiện tại hoàn thành trong tiếng Anh thành 3 gạch đầu dòng, tập trung vào cấu trúc và cách sử dụng.”</td>
+                                    <td class="prompt-cell">“Hãy giải thích khái niệm máy tính lượng tử cho người không rành về công nghệ. Hãy dùng một ví dụ so sánh với máy tính thông thường.”</td>
+                                    <td class="prompt-cell">“Tạo 10 câu hỏi trắc nghiệm về lịch sử Trí tuệ nhân tạo. Yêu cầu mỗi câu có 4 đáp án (A, B, C, D) và phải cung cấp đáp án đúng ở cuối.”</td>
+                                </tr>
+                                <tr class="prompt-row-adv">
+                                    <td><strong>Nâng cao</strong></td>
+                                    <td>Áp dụng kỹ thuật Role Prompting, Chain-of-thought và Few-shot.</td>
+                                    <td class="prompt-cell">“Đóng vai giáo viên tiếng Anh, hãy tóm tắt bài học về thì hiện tại hoàn thành cho học sinh lớp 10. Viết ngắn gọn 3 ý chính và 1 ví dụ minh họa.”</td>
+                                    <td class="prompt-cell">“Bạn là một chuyên gia truyền thông khoa học. Hãy giải thích khái niệm 'Máy tính lượng tử' cho học sinh lớp 10. Hãy giải thích theo từng bước logic: Bước 1: Máy tính thường hoạt động thế nào. Bước 2: Máy tính lượng tử khác biệt ở đâu. Bước 3: Đưa ra ví dụ ẩn dụ về việc 'tìm đường trong một mê cung'.”</td>
+                                    <td class="prompt-cell">“Đóng vai một chuyên gia khảo thí. Tạo bộ đề kiểm tra môn Lịch sử Trí tuệ nhân tạo gồm 5 câu trắc nghiệm. Cấu trúc câu trắc nghiệm bắt buộc phải có phần 'Giải thích'. Ví dụ format: Câu 1: Ai là người đưa ra phép thử Turing? A. Alan Turing B. John McCarthy C. Marvin Minsky D. Arthur Samuel. Đáp án đúng: A. Giải thích: Alan Turing đề xuất phép thử này vào năm 1950...”</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Prompt evaluations -->
+                <div class="card mb-4">
+                    <div class="card-header">
+                        <i class="fa-solid fa-square-poll-vertical"></i>
+                        <h3>Đánh giá và so sánh kết quả phản hồi của AI</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="grid-3col">
+                            <div class="eval-card eval-basic">
+                                <div class="eval-header">Prompt Cơ bản</div>
+                                <ul class="eval-points">
+                                    <li>Kết quả trả về chung chung, có xu hướng dài dòng.</li>
+                                    <li>Dễ bỏ sót luận điểm quan trọng.</li>
+                                    <li>Định dạng khó đọc, thiếu cấu trúc (thường là một khối văn bản).</li>
+                                </ul>
+                            </div>
+                            <div class="eval-card eval-mid">
+                                <div class="eval-header">Prompt Cải tiến</div>
+                                <ul class="eval-points">
+                                    <li>Kết quả gọn gàng, đi thẳng vào trọng tâm.</li>
+                                    <li>Bám sát các khía cạnh yêu cầu, dễ ghi chú.</li>
+                                    <li>Đầu ra có định dạng danh sách dễ nắm bắt.</li>
+                                </ul>
+                            </div>
+                            <div class="eval-card eval-adv">
+                                <div class="eval-header">Prompt Nâng cao</div>
+                                <ul class="eval-points">
+                                    <li>Văn phong chuyên nghiệp, phù hợp với đối tượng hướng tới.</li>
+                                    <li>Áp dụng Chain-of-thought giúp cấu trúc bài rất logic, chặt chẽ.</li>
+                                    <li>Nhờ Few-shot, AI bắt chước chính xác 100% định dạng mong muốn.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Prompt principles (CREATE Formula) -->
+                <div class="card mb-4">
+                    <div class="card-header">
+                        <i class="fa-solid fa-lightbulb"></i>
+                        <h3>Nguyên tắc cốt lõi viết Prompt hiệu quả (Công thức CREATE)</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="create-grid">
+                            <div class="create-item">
+                                <div class="create-letter">C</div>
+                                <div>
+                                    <h5>Context (Bối cảnh)</h5>
+                                    <p>Cung cấp thông tin nền tảng: Bạn đang giải quyết vấn đề gì? Kết quả dành cho ai?</p>
+                                </div>
+                            </div>
+                            <div class="create-item">
+                                <div class="create-letter">R</div>
+                                <div>
+                                    <h5>Role (Vai trò)</h5>
+                                    <p>Chỉ định cho AI đóng vai một chuyên gia trong lĩnh vực để tối ưu hóa văn phong học thuật.</p>
+                                </div>
+                            </div>
+                            <div class="create-item">
+                                <div class="create-letter">E</div>
+                                <div>
+                                    <h5>Explicit Instructions (Rõ ràng)</h5>
+                                    <p>Đưa ra hướng dẫn cụ thể, phân rã công việc lớn thành các bước nhỏ hơn.</p>
+                                </div>
+                            </div>
+                            <div class="create-item">
+                                <div class="create-letter">A</div>
+                                <div>
+                                    <h5>Appearance (Định dạng)</h5>
+                                    <p>Yêu cầu định dạng đầu ra rõ ràng: danh sách gạch đầu dòng, bảng biểu, đoạn văn ngắn.</p>
+                                </div>
+                            </div>
+                            <div class="create-item">
+                                <div class="create-letter">T</div>
+                                <div>
+                                    <h5>Tone (Văn phong)</h5>
+                                    <p>Thiết lập giọng điệu của phản hồi (học thuật, nghiêm túc, dễ hiểu, hài hước).</p>
+                                </div>
+                            </div>
+                            <div class="create-item">
+                                <div class="create-letter">E</div>
+                                <div>
+                                    <h5>Examples (Ví dụ)</h5>
+                                    <p>Cung cấp ví dụ mẫu (Few-shot prompting) khi cần đầu ra có cấu trúc phức tạp.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tip-box mt-3">
+                            <i class="fa-solid fa-circle-info"></i>
+                            <p><strong>Mẹo bổ sung:</strong> Viết prompt là một quá trình lặp lại (Iterative). Bạn nên đọc kết quả đầu ra, đánh giá điểm AI hiểu chưa đúng để bổ sung các "ràng buộc" vào prompt cho lần chạy tiếp theo.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proof Section -->
+                <div class="proof-section mt-4">
+                    <h3 class="proof-title"><i class="fa-solid fa-file-signature"></i> Minh chứng làm bài</h3>
+                    <div class="image-showcase">
+                        <div class="image-box single-img-box">
+                            <img src="images/image36.png" alt="So sánh kết quả ChatGPT">
+                            <span class="image-caption">Hình ảnh minh chứng so sánh kết quả phản hồi của ChatGPT giữa các cấp độ prompt</span>
+                        </div>
+                    </div>
+                    <div class="doc-link-container">
+                        <a href="https://drive.google.com/drive/u/0/folders/1WEnG0FkQuu3_PZ7j5Q6NV_Raq5Ecbajr" target="_blank" class="btn btn-primary">
+                            <i class="fa-solid fa-folder-open"></i> Truy cập thư mục lưu trữ minh chứng prompt
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 5: BÀI 4 -->
+            <section class="portfolio-page" id="bai-4">
+                <div class="page-header">
+                    <span class="chapter-tag">Chương 4: Giao tiếp và hợp tác trong môi trường số</span>
+                    <h2 class="section-title">Bài 4: Sử dụng công cụ hợp tác trực tuyến trong dự án nhóm</h2>
+                    <p class="section-desc">Phân tích thực tiễn phối hợp làm việc nhóm thông qua các nền tảng số và đề xuất giải pháp vượt qua thách thức.</p>
+                </div>
+
+                <!-- Project context -->
+                <div class="grid-2col mb-4">
+                    <div class="card">
+                        <div class="card-header">
+                            <i class="fa-solid fa-circle-info"></i>
+                            <h3>Bối cảnh dự án</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>Báo cáo này minh chứng cho quá trình hoạt động cá nhân của tôi trong <strong>Dự án Sản xuất chuỗi nội dung truyền thông hỗ trợ kỳ thi HSA 2026</strong> (thuộc Ban Truyền thông Đội hỗ trợ Sinh viên SGUET).</p>
+                            <p><strong>Vai trò của tôi:</strong> Xây dựng kịch bản, quản lý file phương tiện (hình ảnh/video) và điều phối công việc với các thành viên khác.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <i class="fa-solid fa-cubes"></i>
+                            <h3>Hệ sinh thái công cụ sử dụng</h3>
+                        </div>
+                        <div class="card-body">
+                            <ul class="styled-list">
+                                <li>
+                                    <span class="list-num">1</span>
+                                    <p><strong>Quản lý dự án (Trello):</strong> Theo dõi tiến độ công việc bằng bảng Kanban trực quan.</p>
+                                </li>
+                                <li>
+                                    <span class="list-num">2</span>
+                                    <p><strong>Soạn thảo cộng tác (Google Docs):</strong> Nơi đội ngũ cùng viết và duyệt kịch bản video.</p>
+                                </li>
+                                <li>
+                                    <span class="list-num">3</span>
+                                    <p><strong>Lưu trữ tài nguyên (Google Drive):</strong> Nơi lưu trữ video source, file thiết kế và tài liệu gốc.</p>
+                                </li>
+                                <li>
+                                    <span class="list-num">4</span>
+                                    <p><strong>Giao tiếp tức thời (Discord):</strong> Trao đổi nhanh thông qua các kênh phân chia chuyên biệt.</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools Pros & Cons Table -->
+                <div class="card mb-4">
+                    <div class="card-header">
+                        <i class="fa-solid fa-table"></i>
+                        <h3>So sánh ưu nhược điểm các công cụ</h3>
+                    </div>
+                    <div class="card-body overflow-x">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Công cụ</th>
+                                    <th>Phân nhóm chức năng</th>
+                                    <th>Ưu điểm nổi bật</th>
+                                    <th>Nhược điểm / Hạn chế</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Trello</strong></td>
+                                    <td>Quản lý dự án & Nhiệm vụ</td>
+                                    <td>Quản lý tiến độ trực quan, dễ theo dõi, phù hợp cho dự án ngắn hạn. Tích hợp Trello Butler tự động hóa tốt.</td>
+                                    <td>Phụ thuộc kết nối mạng; cần cập nhật thường xuyên để tránh sai lệch thông tin tiến độ.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Google Docs</strong></td>
+                                    <td>Soạn thảo tài liệu cộng tác</td>
+                                    <td>Hỗ trợ nhiều người chỉnh sửa cùng lúc, tự động lưu thời gian thực, có chức năng bình luận và chế độ đề xuất.</td>
+                                    <td>Dễ xảy ra tình trạng xung đột kịch bản khi nhiều người chỉnh sửa đồng thời mà không phân quyền.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Google Drive</strong></td>
+                                    <td>Lưu trữ và chia sẻ tệp tin</td>
+                                    <td>Lưu trữ tiện lợi, dễ phân quyền chia sẻ và truy cập từ mọi thiết bị có internet.</td>
+                                    <td>Dung lượng lưu trữ miễn phí hạn chế (15GB), tốc độ tải lên/xuống tệp tin lớn phụ thuộc nhiều vào đường truyền.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Discord</strong></td>
+                                    <td>Giao tiếp & Trao đổi tức thời</td>
+                                    <td>Tạo server riêng, chia các kênh chat chuyên biệt, gọi thoại chất lượng tốt, hỗ trợ webhook thông báo tự động.</td>
+                                    <td>Dễ gây loãng thông tin nếu các kênh chat không được quản lý hoặc phân loại chặt chẽ.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Challenges & Solutions -->
+                <div class="card mb-4">
+                    <div class="card-header">
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+                        <h3>Thách thức & Giải pháp quản lý trực tuyến</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="challenges-container">
+                            <!-- Challenge 1 -->
+                            <div class="challenge-item">
+                                <div class="challenge-title">
+                                    <span class="challenge-num">Thách thức 1</span>
+                                    <h4>Xung đột phiên bản khi cộng tác kịch bản (Google Docs)</h4>
+                                </div>
+                                <div class="challenge-content">
+                                    <p><strong>Thực trạng:</strong> Khi 3 thành viên cùng truy cập sửa kịch bản video, hiện tượng "đè chữ" lên nhau đã xảy ra. Một thành viên vô tình xóa mất đoạn phân cảnh máy quay tôi vừa viết xong, gây gián đoạn suy nghĩ.</p>
+                                    <p><strong>Giải pháp khắc phục:</strong> Yêu cầu mọi người tạm dừng gõ trực tiếp. Thiết lập nguyên tắc: Toàn bộ thành viên chuyển sang chế độ <strong>"Suggesting" (Đề xuất)</strong> thay vì "Editing" (Chỉnh sửa). Mọi thay đổi sẽ hiển thị dưới dạng bình luận biên và chỉ áp dụng khi nhóm trưởng duyệt (Accept).</p>
+                                </div>
+                            </div>
+                            <!-- Challenge 2 -->
+                            <div class="challenge-item">
+                                <div class="challenge-title">
+                                    <span class="challenge-num">Thách thức 2</span>
+                                    <h4>Trôi nổi thông tin & Bỏ lỡ tiến độ (Information Overload)</h4>
+                                </div>
+                                <div class="challenge-content">
+                                    <p><strong>Thực trạng:</strong> Nhóm trao đổi công việc lẫn chuyện phiếm chung một kênh khiến các link Drive quan trọng hay thông báo hạn chót trên Trello bị trôi rất nhanh, dẫn tới thành viên không nắm bắt kịp.</p>
+                                    <p><strong>Giải pháp khắc phục:</strong> Tạo riêng kênh <code>#announcement</code> trên Discord và phân quyền chỉ Trưởng nhóm được gửi thông báo. Ghim các đường link tài nguyên cốt lõi lên đầu kênh. Tích hợp <strong>Trello Butler Webhook</strong> đẩy tin nhắn cảnh báo tự động về Discord khi có thẻ việc bị quá hạn (Overdue).</p>
+                                </div>
+                            </div>
+                            <!-- Challenge 3 -->
+                            <div class="challenge-item">
+                                <div class="challenge-title">
+                                    <span class="challenge-num">Thách thức 3</span>
+                                    <h4>Dung lượng lưu trữ giới hạn & Tốc độ đồng bộ chậm</h4>
+                                </div>
+                                <div class="challenge-content">
+                                    <p><strong>Thực trạng:</strong> Các file video gốc 4K quay bằng máy Fujifilm có dung lượng hàng chục GB. Đẩy toàn bộ lên Drive miễn phí (15GB) báo đầy ngay lập tức, đồng thời tải xuống quá lâu.</p>
+                                    <p><strong>Giải pháp khắc phục:</strong> Áp dụng lưu trữ phân tầng. Chỉ upload tài liệu văn bản và các file ảnh proxy chất lượng thấp lên Google Drive để duyệt trước. File Video Raw siêu nặng được chép tay qua ổ cứng ngoài (HDD) cho Editor tại trường, chỉ upload file Final đã nén lên Drive để duyệt lần cuối.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proof Section -->
+                <div class="proof-section mt-4">
+                    <h3 class="proof-title"><i class="fa-solid fa-file-signature"></i> Minh chứng làm bài</h3>
+                    <div class="carousel-container">
+                        <div class="carousel-slide">
+                            <div class="image-box">
+                                <img src="images/image39.png" alt="Bảng Trello dự án">
+                                <span class="image-caption">Hình ảnh minh chứng không gian làm việc Trello phân chia 3 cột: Cần làm - Đang làm - Xong</span>
+                            </div>
+                            <div class="mockup-box-wrapper">
+                                <div class="mockup-box doc-mockup">
+                                    <div class="mockup-header"><i class="fa-solid fa-file-lines"></i> Google Docs - Suggesting Mode (Minh chứng Ảnh 8)</div>
+                                    <div class="mockup-body">
+                                        <p>Kịch bản video: Giới thiệu kỳ thi HSA 2026...</p>
+                                        <p class="suggest-text">[Đề xuất bởi Châu Anh]: Thay thế "kỳ thi quốc gia" bằng "kỳ thi đánh giá năng lực VNU". <span class="accept-btn"><i class="fa-solid fa-check"></i> Chấp nhận</span></p>
+                                    </div>
+                                </div>
+                                <div class="mockup-box discord-mockup">
+                                    <div class="mockup-header"><i class="fa-brands fa-discord"></i> Discord - Ghim Thông báo (Minh chứng Ảnh 9)</div>
+                                    <div class="mockup-body">
+                                        <p class="pin-badge"><i class="fa-solid fa-thumbtack"></i> Tin nhắn được ghim</p>
+                                        <p class="bot-msg"><strong>[Trello Bot]</strong> Thẻ việc <em>"Hoàn thiện Kịch bản Tập 1"</em> đã quá hạn (Overdue)! Người phụ trách: @BaoNgoc.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doc-link-container">
+                        <a href="https://docs.google.com/document/d/1HfYH_nAUUOgGOElcXpkiv_FNY9UMuDpb/edit" target="_blank" class="btn btn-primary">
+                            <i class="fa-solid fa-file-word"></i> Xem báo cáo chi tiết về hợp tác nhóm
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 6: BÀI 5 -->
+            <section class="portfolio-page" id="bai-5">
+                <div class="page-header">
+                    <span class="chapter-tag">Chương 5: Sáng tạo nội dung số</span>
+                    <h2 class="section-title">Bài 5: Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung</h2>
+                    <p class="section-desc">Phối hợp giữa trí tuệ nhân tạo (AI) và năng lực sáng tạo của con người để tối ưu hóa quá trình sản xuất nội dung số chuyên nghiệp.</p>
+                </div>
+
+                <!-- AI and Human Collaboration Flow -->
+                <div class="card mb-4">
+                    <div class="card-header">
+                        <i class="fa-solid fa-lightbulb"></i>
+                        <h3>Dự án: Thiết lập thông số Mirrorless chụp ảnh chân dung ngoài trời xóa phông</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="collab-ratio mb-3">
+                            <span class="ratio-label">Tỷ lệ đóng góp giá trị trong dự án:</span>
+                            <div class="ratio-bar">
+                                <div class="ratio-ai" style="width: 35%;">AI hỗ trợ nền tảng (35%)</div>
+                                <div class="ratio-human" style="width: 65%;">Con người quyết định chuyên môn (65%)</div>
+                            </div>
+                        </div>
+
+                        <div class="collab-steps">
+                            <!-- Step 1 -->
+                            <div class="collab-step-item">
+                                <div class="collab-step-title">
+                                    <span class="collab-badge">Bước 1</span>
+                                    <h4>Lên cấu trúc nội dung với Gemini</h4>
+                                </div>
+                                <div class="collab-step-body">
+                                    <div class="prompt-box">
+                                        <strong>Prompt đã sử dụng:</strong> "Đóng vai một nhiếp ảnh gia, hãy lập một dàn ý Infographic ngắn gọn (4 phần) hướng dẫn sinh viên cách thiết lập thông số máy ảnh Mirrorless để chụp ảnh chân dung ngoài trời có xóa phông. Trình bày dưới dạng bullet point."
+                                    </div>
+                                    <p class="result-text"><strong>Kết quả từ AI:</strong> Gemini nhanh chóng xây dựng một dàn ý lý thuyết chuẩn xác về tam giác phơi sáng (Khẩu độ f, Tốc độ màn trập, ISO) và cách lựa chọn hướng chiếu sáng phù hợp.</p>
+                                </div>
+                            </div>
+                            <!-- Step 2 -->
+                            <div class="collab-step-item">
+                                <div class="collab-step-title">
+                                    <span class="collab-badge">Bước 2</span>
+                                    <h4>Con người tinh chỉnh và cá nhân hóa chuyên môn</h4>
+                                </div>
+                                <div class="collab-step-body">
+                                    <p><strong>Khung xương lý thuyết từ AI:</strong> Cung cấp đầy đủ thông số khẩu độ mở lớn (f/1.8 - f/2.8), ISO thấp (100) và tốc độ màn trập cao.</p>
+                                    <p><strong>Phần tinh chỉnh thực tế (Con người):</strong> Tôi tiến hành lược bỏ những lý thuyết hàn lâm không cần thiết. Dựa trên kinh nghiệm thực tế sử dụng dòng máy <strong>Fujifilm X-T100</strong>, tôi bổ sung công thức màu giả lập phim <strong>(Film Simulation Recipe)</strong> mang tên <em>Classic Chrome</em> chuyên dụng để chụp tại khu vực sân G3 của trường Đại học Kinh tế, giúp nội dung có tính thực tế và thực chiến cao hơn.</p>
+                                </div>
+                            </div>
+                            <!-- Step 3 -->
+                            <div class="collab-step-item">
+                                <div class="collab-step-title">
+                                    <span class="collab-badge">Bước 3</span>
+                                    <h4>Tạo hình ảnh trực quan với DALL-E 3</h4>
+                                </div>
+                                <div class="collab-step-body">
+                                    <div class="prompt-box">
+                                        <strong>Prompt DALL-E 3:</strong> "A flat lay minimalist illustration of a vintage silver mirrorless camera (similar to Fujifilm) with a portrait lens, surrounded by some autumn leaves and a coffee cup, soft lighting, pastel color palette, vector art style."
+                                    </div>
+                                    <p class="result-text"><strong>Kết quả từ AI:</strong> Tạo ra 4 bức ảnh minh họa phong cách vector đậm chất nghệ thuật, đồng bộ và phù hợp tốt với gu thẩm mỹ của sinh viên.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proof Section -->
+                <div class="proof-section mt-4">
+                    <h3 class="proof-title"><i class="fa-solid fa-file-signature"></i> Minh chứng làm bài</h3>
+                    <div class="image-showcase">
+                        <div class="image-box single-img-box">
+                            <img src="images/image33.png" alt="DALL-E 3 thế hệ ảnh">
+                            <span class="image-caption">Hình ảnh minh chứng giao diện tạo ảnh DALL-E 3 với bộ 4 ảnh thiết kế camera tối giản phong cách pastel</span>
+                        </div>
+                    </div>
+                    <div class="doc-link-container">
+                        <a href="https://docs.google.com/document/d/1nZ2QA40uqb9I3KOzNzPsfdK04I9S567I/edit" target="_blank" class="btn btn-primary">
+                            <i class="fa-solid fa-file-word"></i> Xem tài liệu sáng tạo nội dung chi tiết
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 7: BÀI 6 -->
+            <section class="portfolio-page" id="bai-6">
+                <div class="page-header">
+                    <span class="chapter-tag">Chương 6: An toàn và liêm chính học thuật trong môi trường số</span>
+                    <h2 class="section-title">Bài 6: Sử dụng AI có trách nhiệm trong học tập và nghiên cứu</h2>
+                    <p class="section-desc">Phân tích đạo đức học thuật khi ứng dụng AI và xây dựng hệ thống nguyên tắc hành vi có trách nhiệm.</p>
+                </div>
+
+                <div class="grid-2col mb-4">
+                    <!-- Policy Card -->
+                    <div class="card">
+                        <div class="card-header">
+                            <i class="fa-solid fa-scale-balanced"></i>
+                            <h3>Chính sách AI tại nhà trường (VNU)</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>Qua nghiên cứu quy định của Đại học Quốc gia Hà Nội (VNU), hiện tại chưa có văn bản riêng biệt chỉ dành cho trí tuệ nhân tạo. Tuy nhiên, việc ứng dụng AI được đặt trực tiếp trong khung đạo đức học thuật chung:</p>
+                            <ul class="styled-list">
+                                <li>Trung thực trong học tập, thi cử và nghiên cứu khoa học.</li>
+                                <li>Nghiêm cấm đạo văn và hành vi giả mạo kết quả học thuật.</li>
+                                <li>VNU xem AI là <strong>công cụ hỗ trợ</strong>, không được dùng để làm thay tư duy độc lập hoặc làm sai lệch kết quả đánh giá năng lực của người học.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Ethical boundaries -->
+                    <div class="card">
+                        <div class="card-header">
+                            <i class="fa-solid fa-circle-exclamation"></i>
+                            <h3>Ranh giới Đạo đức học thuật</h3>
+                        </div>
+                        <div class="card-body">
+                            <div class="ethics-item">
+                                <strong>Hỗ trợ và Gian lận:</strong>
+                                <p>Sử dụng AI để gợi ý dàn ý, tham khảo ý tưởng hoặc cải thiện cách diễn đạt là hợp lý. Sử dụng AI viết toàn bộ bài làm rồi nộp dưới tên mình là gian lận học thuật.</p>
+                            </div>
+                            <div class="ethics-item mt-2">
+                                <strong>Bản quyền & Đạo văn:</strong>
+                                <p>AI tổng hợp thông tin từ nhiều nguồn và có thể sao chép không chủ ý. Người học cần kiểm tra chéo, biên tập lại và thực hiện trích dẫn nguồn đầy đủ.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Personal Principles -->
+                <div class="card mb-4">
+                    <div class="card-header">
+                        <i class="fa-solid fa-list-check"></i>
+                        <h3>Bộ 6 nguyên tắc cá nhân sử dụng AI có trách nhiệm</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="principles-grid">
+                            <div class="principle-card">
+                                <span class="p-num">1</span>
+                                <h5>Hỗ trợ, không thay thế</h5>
+                                <p>AI chỉ là công cụ hỗ trợ tư duy, mọi ý kiến phản biện và kết luận cuối cùng phải do bản thân thực hiện.</p>
+                            </div>
+                            <div class="principle-card">
+                                <span class="p-num">2</span>
+                                <h5>Luôn luôn minh bạch</h5>
+                                <p>Ghi rõ phần nội dung hoặc tác vụ nào trong bài làm có sự hỗ trợ của AI để đảm bảo tính trung thực.</p>
+                            </div>
+                            <div class="principle-card">
+                                <span class="p-num">3</span>
+                                <h5>Tuân thủ quy định</h5>
+                                <p>Chỉ dùng AI trong những phạm vi được giảng viên và quy định nhà trường cho phép.</p>
+                            </div>
+                            <div class="principle-card">
+                                <span class="p-num">4</span>
+                                <h5>Tự chịu trách nhiệm</h5>
+                                <p>Tự chịu trách nhiệm hoàn toàn về tính chính xác, chân thực và chất lượng của mọi nội dung bài nộp.</p>
+                            </div>
+                            <div class="principle-card">
+                                <span class="p-num">5</span>
+                                <h5>Kiểm chứng & Cá nhân hóa</h5>
+                                <p>Không chép nguyên văn. Luôn kiểm chứng số liệu, chỉnh sửa câu từ và lồng ghép tư duy riêng biệt.</p>
+                            </div>
+                            <div class="principle-card">
+                                <span class="p-num">6</span>
+                                <h5>Tránh phụ thuộc quá mức</h5>
+                                <p>Sử dụng AI có chừng mực để không làm suy giảm khả năng tự học, viết và phân tích độc lập.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proof Section -->
+                <div class="proof-section mt-4">
+                    <h3 class="proof-title"><i class="fa-solid fa-file-signature"></i> Minh chứng làm bài</h3>
+                    <div class="carousel-container">
+                        <div class="carousel-slide flex-wrap">
+                            <div class="image-box two-img-box">
+                                <img src="images/image4.png" alt="Infographic phần 1">
+                                <span class="image-caption">Hình ảnh Infographic phần đầu: AI hỗ trợ & Minh bạch thông tin</span>
+                            </div>
+                            <div class="image-box two-img-box">
+                                <img src="images/image16.png" alt="Infographic phần 2">
+                                <span class="image-caption">Hình ảnh Infographic phần sau: Tuân thủ quy định & Trách nhiệm cá nhân</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doc-link-container">
+                        <a href="https://docs.google.com/document/d/1nZ2QA40uqb9I3KOzNzPsfdK04I9S567I/edit" target="_blank" class="btn btn-primary">
+                            <i class="fa-solid fa-file-word"></i> Xem tài liệu chuyên đề liêm chính học thuật
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 8: TỔNG KẾT & LIÊN HỆ -->
+            <section class="portfolio-page" id="tong-ket">
+                <div class="page-header">
+                    <h2 class="section-title">Tổng kết & Thông tin liên hệ</h2>
+                    <p class="section-desc">Đánh giá hành trình phát triển kỹ năng số và thông tin kết nối.</p>
+                </div>
+
+                <div class="grid-2col">
+                    <!-- Reflection -->
+                    <div class="card reflection-card">
+                        <div class="card-header">
+                            <i class="fa-solid fa-comment-dots"></i>
+                            <h3>Personal Reflection (Bài tự đánh giá)</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>Trong quá trình làm Portfolio, điều khiến em áp lực nhất lúc đầu là làm sao để liên kết tất cả bài tập thành một sản phẩm thống nhất. Vì mỗi bài có yêu cầu khác nhau nên em khá dễ bị rối, phải chỉnh sửa bố cục nhiều lần để Portfolio nhìn gọn gàng và mạch lạc hơn.</p>
+                            <p>Dần dần, em nhận ra đây không chỉ là một bài nộp mà là một quá trình học thật sự. Những việc tưởng nhỏ như quản lý tệp, lưu tài liệu hay ghi nguồn tham khảo lại giúp em hình thành thói quen làm việc có tổ chức và cẩn thận hơn. Em cũng học được cách tìm kiếm thông tin học thuật hiệu quả và biết đánh giá độ tin cậy của nguồn.</p>
+                            <p>Phần em thích nhất là sử dụng AI và viết prompt. Em hiểu rằng muốn AI hỗ trợ tốt thì mình phải đặt câu hỏi rõ ràng, có mục tiêu và biết kiểm tra lại kết quả. Kết thúc dự án, em thấy bản thân tiến bộ hơn cả về kỹ năng số lẫn cách học: chủ động hơn, biết tự đánh giá và cải thiện từng bước. Portfolio vì vậy không chỉ là sản phẩm cuối cùng mà còn là dấu mốc ghi lại quá trình em phát triển.</p>
+                        </div>
+                    </div>
+
+                    <!-- Contact -->
+                    <div class="card contact-card">
+                        <div class="card-header">
+                            <i class="fa-solid fa-address-book"></i>
+                            <h3>Thông tin liên hệ (Contact)</h3>
+                        </div>
+                        <div class="card-body text-center">
+                            <div class="contact-avatar">HBN</div>
+                            <h4 class="contact-name">Hoàng Bảo Ngọc</h4>
+                            <p class="contact-title">Sinh viên Trường Đại học Kinh tế - ĐHQGHN</p>
+                            
+                            <div class="contact-details-list">
+                                <div class="contact-detail-item">
+                                    <div class="c-icon"><i class="fa-solid fa-phone"></i></div>
+                                    <div class="c-text">
+                                        <span>Số điện thoại</span>
+                                        <strong>0826265032</strong>
+                                    </div>
+                                </div>
+                                <div class="contact-detail-item">
+                                    <div class="c-icon"><i class="fa-solid fa-envelope"></i></div>
+                                    <div class="c-text">
+                                        <span>Địa chỉ Email</span>
+                                        <strong>baongochoang0902@gmail.com</strong>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="social-links">
+                                <a href="#" class="social-btn"><i class="fa-brands fa-facebook"></i></a>
+                                <a href="#" class="social-btn"><i class="fa-brands fa-linkedin"></i></a>
+                                <a href="#" class="social-btn"><i class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
